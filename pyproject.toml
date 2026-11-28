@@ -3,6 +3,7 @@ name = "depthpro2-onnxruntime"
 version = "0.1.0"
 description = "Depth Pro 2 (S/B/L/H) exported to ONNX: metric depth with onnxruntime, no PyTorch"
 readme = "README.md"
+authors = [{ name = "nnn112358" }]
 requires-python = ">=3.11,<3.13"
 dependencies = [
   "click",

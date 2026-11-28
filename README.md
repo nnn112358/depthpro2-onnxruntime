@@ -1,5 +1,7 @@
 # depthpro2-onnxruntime
 
+作者: [nnn112358](https://github.com/nnn112358)
+
 [Depth Pro 2](https://github.com/apple-aiml-research/ml-depth-pro-2)（Apple、単眼メートル深度推定）を ONNX に変換し、PyTorch なしで onnxruntime だけで推論するためのコードです。S / B / L / H の全サイズに対応しています。
 
 - 入力サイズは可変。画像をそのままの解像度で推論できます。
@@ -109,6 +111,10 @@ CUDA 側の誤差は TF32 などによる演算順序の違いの範囲です。
 | `infer.py` | onnxruntime による推論（torch 不要） |
 | `compare_models.py` | 全サイズの比較画像 |
 | `verify.py` | PyTorch 実装との数値照合 |
+
+## 作者
+
+[nnn112358](https://github.com/nnn112358) が作成しました。ONNX への変換、onnxruntime による推論、比較・照合のコードはこのリポジトリのオリジナルです。Depth Pro 2 のモデルと元の実装は Apple によるもので、このリポジトリは Apple の公式プロジェクトではありません。
 
 ## ライセンス
 
