@@ -1,0 +1,27 @@
+[project]
+name = "depthpro2-onnxruntime"
+version = "0.1.0"
+description = "Depth Pro 2 (S/B/L/H) exported to ONNX: metric depth with onnxruntime, no PyTorch"
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+  "click",
+  "matplotlib",
+  "numpy",
+  "onnxruntime-gpu[cuda,cudnn]",
+  "pillow",
+]
+
+[project.optional-dependencies]
+# Only needed to export the models and to compare them with PyTorch.
+export = [
+  "depth_pro_2",
+  "onnx",
+  "onnxscript",
+]
+
+[tool.uv]
+package = false
+
+[tool.uv.sources]
+depth_pro_2 = { git = "https://github.com/apple-aiml-research/ml-depth-pro-2", rev = "aa389cb" }
